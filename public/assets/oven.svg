@@ -1,0 +1,18 @@
+<svg width="280" height="220" viewBox="0 0 280 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="280" height="220" rx="26" fill="url(#bg)"/>
+  <rect x="62" y="16" width="156" height="188" rx="22" fill="#D8E0E7"/>
+  <rect x="74" y="34" width="132" height="18" rx="9" fill="#AAB5BF"/>
+  <rect x="78" y="60" width="124" height="108" rx="18" fill="#121A28"/>
+  <rect x="92" y="74" width="96" height="80" rx="12" fill="url(#glass)"/>
+  <rect x="102" y="176" width="76" height="10" rx="5" fill="#EEF3F8"/>
+  <defs>
+    <linearGradient id="bg" x1="22" y1="18" x2="250" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EDF2FF"/>
+      <stop offset="1" stop-color="#FFF4E7"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="92" y1="74" x2="188" y2="154" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4267FF"/>
+      <stop offset="1" stop-color="#0F1722"/>
+    </linearGradient>
+  </defs>
+</svg>
